@@ -648,15 +648,15 @@ is divided into two main steps:
 - **Cleaning:** The second step entails processing and cleaning the raw
   data files to generate five relational tables.
 
-The `R` code is available in the following [GitHub
-repository](https://github.com/tdelcey/becoming_economists/tree/main/FR/R).
+The `R` code is available in the following [Codeberg
+repository](https://codeberg.org/tdelcey/becoming_economists/src/branch/main/FR/R).
 The following diagram illustrates the relationships between each script.
 If you encounter any errors or have questions regarding the data or the
 codes, please submit an
-[issue](https://github.com/tdelcey/becoming_economists/issues).
+[issue](https://codeberg.org/tdelcey/becoming_economists/issues).
 
 <div class="grViz html-widget html-fill-item" id="htmlwidget-72fc70562187cae0a478" style="width:672px;height:480px;"></div>
-<script type="application/json" data-for="htmlwidget-72fc70562187cae0a478">{"x":{"diagram":"\ndigraph project_dag {\n graph [layout = dot, rankdir = TB]\n \n # Define nodes\n scraping_sudoc_id [label = \"scraping_sudoc_id.R\", shape = box, style = filled, fillcolor = lightblue, URL = \"https://github.com/tdelcey/becoming_economists/blob/main/FR/R/scraping_sudoc_id.R\"]\n scraping_sudoc_api [label = \"scraping_sudoc_api.R\", shape = box, style = filled, fillcolor = lightblue, URL = \"https://github.com/tdelcey/becoming_economists/blob/main/FR/R/scraping_sudoc_api.R\"]\n cleaning_sudoc [label = \"cleaning_sudoc.R\", shape = box, style = filled, fillcolor = lightyellow, URL = \"https://github.com/tdelcey/becoming_economists/blob/main/FR/R/cleaning_sudoc.R\"]\n downloading_theses_fr [label = \"downloading_theses_fr.R\", shape = box, style = filled, fillcolor = lightblue, URL = \"https://github.com/tdelcey/becoming_economists/blob/main/FR/R/downloading_theses_fr.R\"]\n cleaning_thesesfr [label = \"cleaning_thesesfr.R\", shape = box, style = filled, fillcolor = lightyellow, URL = \"https://github.com/tdelcey/becoming_economists/blob/main/FR/R/cleaning_thesesfr.R\"]\n merging_database [label = \"merging_sudoc_thesesfr.R\", shape = box, style = filled, fillcolor = lightyellow, URL = \"https://github.com/tdelcey/becoming_economists/blob/main/FR/R/merging_sudoc_thesesfr.R\"]\n idref_institutions [label = \"scraping_idref_institution.R\", shape = box, style = filled, fillcolor = lightblue, URL = \"https://github.com/tdelcey/becoming_economists/blob/main/FR/R/scraping_idref_institution.R\"]\n idref_persons [label = \"scraping_idref_person.R\", shape = box, style = filled, fillcolor = lightblue, URL = \"https://github.com/tdelcey/becoming_economists/blob/main/FR/R/scraping_idref_person.R\"]\n cleaning_metadata [label = \"cleaning_metadata.R\", shape = box, style = filled, fillcolor = lightyellow, URL = \"https://github.com/tdelcey/becoming_economists/blob/main/FR/R/cleaning_metadata.R\"]\n cleaning_institutions [label = \"cleaning_institutions.R\", shape = box, style = filled, fillcolor = lightyellow, URL = \"https://github.com/tdelcey/becoming_economists/blob/main/FR/R/cleaning_institutions.R\"]\n cleaning_individuals [label = \"cleaning_individuals.R\", shape = box, style = filled, fillcolor = lightyellow, URL = \"https://github.com/tdelcey/becoming_economists/blob/main/FR/R/cleaning_individuals.R\"]\n cleaning_edges [label = \"cleaning_edges.R\", shape = box, style = filled, fillcolor = lightyellow, URL = \"https://github.com/tdelcey/becoming_economists/blob/main/FR/R/cleaning_edges.R\"]\n adding_columns [label = \"adding_columns_metadata.R\", shape = box, style = filled, fillcolor = lightyellow, URL = \"https://github.com/tdelcey/becoming_economists/blob/main/FR/R/adding_columns_metadata.R\"]\n \n # Define edges\n scraping_sudoc_id -> scraping_sudoc_api\n scraping_sudoc_api -> cleaning_sudoc \n downloading_theses_fr -> cleaning_thesesfr\n cleaning_sudoc -> merging_database\n cleaning_thesesfr -> merging_database\n merging_database -> idref_institutions\n merging_database -> idref_persons\n merging_database -> cleaning_metadata\n idref_institutions -> cleaning_institutions\n idref_persons -> cleaning_individuals\n cleaning_metadata -> cleaning_edges\n cleaning_institutions -> cleaning_edges\n cleaning_individuals -> cleaning_edges\n cleaning_edges -> adding_columns\n}\n","config":{"engine":"dot","options":null}},"evals":[],"jsHooks":[]}</script>
+<script type="application/json" data-for="htmlwidget-72fc70562187cae0a478">{"x":{"diagram":"\ndigraph project_dag {\n graph [layout = dot, rankdir = TB]\n \n # Define nodes\n scraping_sudoc_id [label = \"scraping_sudoc_id.R\", shape = box, style = filled, fillcolor = lightblue, URL = \"https://codeberg.org/tdelcey/becoming_economists/src/branch/main/FR/R/scraping_sudoc_id.R\"]\n scraping_sudoc_api [label = \"scraping_sudoc_api.R\", shape = box, style = filled, fillcolor = lightblue, URL = \"https://codeberg.org/tdelcey/becoming_economists/src/branch/main/FR/R/scraping_sudoc_api.R\"]\n cleaning_sudoc [label = \"cleaning_sudoc.R\", shape = box, style = filled, fillcolor = lightyellow, URL = \"https://codeberg.org/tdelcey/becoming_economists/src/branch/main/FR/R/cleaning_sudoc.R\"]\n downloading_theses_fr [label = \"downloading_theses_fr.R\", shape = box, style = filled, fillcolor = lightblue, URL = \"https://codeberg.org/tdelcey/becoming_economists/src/branch/main/FR/R/downloading_theses_fr.R\"]\n cleaning_thesesfr [label = \"cleaning_thesesfr.R\", shape = box, style = filled, fillcolor = lightyellow, URL = \"https://codeberg.org/tdelcey/becoming_economists/src/branch/main/FR/R/cleaning_thesesfr.R\"]\n merging_database [label = \"merging_sudoc_thesesfr.R\", shape = box, style = filled, fillcolor = lightyellow, URL = \"https://codeberg.org/tdelcey/becoming_economists/src/branch/main/FR/R/merging_sudoc_thesesfr.R\"]\n idref_institutions [label = \"scraping_idref_institution.R\", shape = box, style = filled, fillcolor = lightblue, URL = \"https://codeberg.org/tdelcey/becoming_economists/src/branch/main/FR/R/scraping_idref_institution.R\"]\n idref_persons [label = \"scraping_idref_person.R\", shape = box, style = filled, fillcolor = lightblue, URL = \"https://codeberg.org/tdelcey/becoming_economists/src/branch/main/FR/R/scraping_idref_person.R\"]\n cleaning_metadata [label = \"cleaning_metadata.R\", shape = box, style = filled, fillcolor = lightyellow, URL = \"https://codeberg.org/tdelcey/becoming_economists/src/branch/main/FR/R/cleaning_metadata.R\"]\n cleaning_institutions [label = \"cleaning_institutions.R\", shape = box, style = filled, fillcolor = lightyellow, URL = \"https://codeberg.org/tdelcey/becoming_economists/src/branch/main/FR/R/cleaning_institutions.R\"]\n cleaning_individuals [label = \"cleaning_individuals.R\", shape = box, style = filled, fillcolor = lightyellow, URL = \"https://codeberg.org/tdelcey/becoming_economists/src/branch/main/FR/R/cleaning_individuals.R\"]\n cleaning_edges [label = \"cleaning_edges.R\", shape = box, style = filled, fillcolor = lightyellow, URL = \"https://codeberg.org/tdelcey/becoming_economists/src/branch/main/FR/R/cleaning_edges.R\"]\n adding_columns [label = \"adding_columns_metadata.R\", shape = box, style = filled, fillcolor = lightyellow, URL = \"https://codeberg.org/tdelcey/becoming_economists/src/branch/main/FR/R/adding_columns_metadata.R\"]\n \n # Define edges\n scraping_sudoc_id -> scraping_sudoc_api\n scraping_sudoc_api -> cleaning_sudoc \n downloading_theses_fr -> cleaning_thesesfr\n cleaning_sudoc -> merging_database\n cleaning_thesesfr -> merging_database\n merging_database -> idref_institutions\n merging_database -> idref_persons\n merging_database -> cleaning_metadata\n idref_institutions -> cleaning_institutions\n idref_persons -> cleaning_individuals\n cleaning_metadata -> cleaning_edges\n cleaning_institutions -> cleaning_edges\n cleaning_individuals -> cleaning_edges\n cleaning_edges -> adding_columns\n}\n","config":{"engine":"dot","options":null}},"evals":[],"jsHooks":[]}</script>
 
 ## Scraping
 
@@ -668,7 +668,7 @@ Theses records are registered in [theses.fr](https://theses.fr/) since
 website. They can be downloaded directly at this
 [URL](https://www.data.gouv.fr/fr/datasets/r/eb06a4f5-a9f1-4775-8226-33425c933272).
 The set of data we downloaded dated back from January 2024. The
-[downloading_theses_fr.R](https://github.com/tdelcey/becoming_economists/blob/main/FR/R/downloading_theses_fr.R)
+[downloading_theses_fr.R](https://codeberg.org/tdelcey/becoming_economists/src/branch/main/FR/R/downloading_theses_fr.R)
 script allows to download the `.csv` on data.gouv and to compress and
 store it in `.rds` format.
 
@@ -699,9 +699,9 @@ approach:
   allowing to retrieve thesis records.
 
 The
-[scraping_sudoc_id.R](https://github.com/tdelcey/becoming_economists/blob/main/FR/R/scraping_sudoc_id.R)
+[scraping_sudoc_id.R](https://codeberg.org/tdelcey/becoming_economists/src/branch/main/FR/R/scraping_sudoc_id.R)
 collects the thesis records URLs. Then, the
-[scraping_sudoc_api.R](https://github.com/tdelcey/becoming_economists/blob/main/FR/R/scraping_sudoc_api.R)
+[scraping_sudoc_api.R](https://codeberg.org/tdelcey/becoming_economists/src/branch/main/FR/R/scraping_sudoc_api.R)
 allows to query the [Sudoc
 API](https://api.gouv.fr/documentation/api-sudoc) to retrieve structured
 metadata for each thesis, including information such as title, author,
@@ -711,7 +711,7 @@ the relevant information.[^7]
 
 > [!NOTE]
 >
-> [scraping_sudoc_api.R](https://github.com/tdelcey/becoming_economists/blob/main/FR/R/scraping_sudoc_api.R)
+> [scraping_sudoc_api.R](https://codeberg.org/tdelcey/becoming_economists/src/branch/main/FR/R/scraping_sudoc_api.R)
 > utilizes parallel processing to accelerate data collection. It is
 > designed with robust error and exception handling, ensuring efficient
 > and reliable data retrieval. Moreover, the script is highly adaptable
@@ -723,9 +723,9 @@ We utilize the IdRef identifiers collected from Sudoc and These.fr to
 retrieve additional information about entities, such as date of birth,
 gender, last known institutions, institutions’ preferred and alternate
 names, and years of existence. The scripts
-[scraping_idref_person.R](https://github.com/tdelcey/becoming_economists/blob/main/FR/R/scraping_idref_person.R)
+[scraping_idref_person.R](https://codeberg.org/tdelcey/becoming_economists/src/branch/main/FR/R/scraping_idref_person.R)
 and
-[scraping_idref_institution.R](https://github.com/tdelcey/becoming_economists/blob/main/FR/R/scraping_idref_institution.R)
+[scraping_idref_institution.R](https://codeberg.org/tdelcey/becoming_economists/src/branch/main/FR/R/scraping_idref_institution.R)
 use the IdRef identifiers as input to query the [IdRef
 API](https://www.idref.fr/) and organize the retrieved information into
 structured tables.
@@ -740,7 +740,7 @@ five data tables.
 ### Sudoc
 
 The
-[cleaning_sudoc.R](https://github.com/tdelcey/becoming_economists/blob/main/FR/R/cleaning_sudoc.R)
+[cleaning_sudoc.R](https://codeberg.org/tdelcey/becoming_economists/src/branch/main/FR/R/cleaning_sudoc.R)
 script cleans the Sudoc data. It has two main objectives: managing
 duplicated identifiers and transforming the raw Sudoc data into a
 structured dataset. The process involves evaluating the data quality and
@@ -801,7 +801,7 @@ stable across versions (see “Temporary identifiers” above).
 ### Theses.fr
 
 The
-[cleaning_thesesfr.R](https://github.com/tdelcey/becoming_economists/blob/main/FR/R/thesesfr_cleaning.R)
+[cleaning_thesesfr.R](https://codeberg.org/tdelcey/becoming_economists/src/branch/main/FR/R/cleaning_thesesfr.R)
 script focuses on cleaning and structuring metadata for theses related
 to economics, extracted from the theses.fr database. The methodology
 closely parallels the approach used for Sudoc: assessing data quality,
@@ -822,7 +822,7 @@ identification and disambiguation efforts.
 ### Merging
 
 The
-[merging_database.R](https://github.com/tdelcey/becoming_economists/blob/main/FR/R/merging_database.R)
+[merging_sudoc_thesesfr.R](https://codeberg.org/tdelcey/becoming_economists/src/branch/main/FR/R/merging_sudoc_thesesfr.R)
 script processes four types of tables—theses, edges, individuals, and
 institutions—generated from both the Sudoc and Theses.fr datasets. The
 script merges these tables in pairs to produce four intermediate merged
@@ -832,7 +832,7 @@ standardized in the following scripts.
 ### Metadata
 
 The script
-[cleaning_metadata.R](https://github.com/tdelcey/becoming_economists/blob/main/FR/R/cleaning_metadata.R)
+[cleaning_metadata.R](https://codeberg.org/tdelcey/becoming_economists/src/branch/main/FR/R/cleaning_metadata.R)
 is designed to clean and harmonize theses metadata. Metadata from Sudoc
 and theses.fr is derived from a variety of local institutions and
 individuals, which often results in inconsistencies and errors. This
@@ -896,12 +896,12 @@ Table 6: Example of theses identified as duplicates
 >
 > Our script allows also for handling duplicates manually. If you spot
 > an undetected duplicate, please [let us
-> know](https://github.com/tdelcey/becoming_economists/issues).
+> know](https://codeberg.org/tdelcey/becoming_economists/issues).
 
 ### Institutions
 
 The script
-[cleaning_institution.R](https://github.com/tdelcey/becoming_economists/blob/main/FR/R/cleaning_institution.R)
+[cleaning_institutions.R](https://codeberg.org/tdelcey/becoming_economists/src/branch/main/FR/R/cleaning_institutions.R)
 is dedicated to standardizing and improving the quality of institution
 data.
 
@@ -910,7 +910,7 @@ table, `thesis_institution`. This script focuses on cleaning and
 standardizing these names to ensure consistency and accuracy. A key goal
 is replacing temporary institution identifiers (`id_sudoc_temp` or
 `id_thesesfr_temp`) created in
-[merging_database.R](https://github.com/tdelcey/becoming_economists/blob/main/FR/R/merging_database.R)
+[merging_sudoc_thesesfr.R](https://codeberg.org/tdelcey/becoming_economists/src/branch/main/FR/R/merging_sudoc_thesesfr.R)
 with the official IdRef identifiers. This process relies on matching
 institution names and thesis defense dates, accounting for historical
 changes in institutional structures (e.g., the division of the
@@ -935,12 +935,12 @@ institution name matches “University of Paris” and:
 ### Individuals
 
 The script
-[cleaning_individuals.R](https://github.com/tdelcey/becoming_economists/blob/main/FR/R/cleaning_individuals.R)
+[cleaning_individuals.R](https://codeberg.org/tdelcey/becoming_economists/src/branch/main/FR/R/cleaning_individuals.R)
 is designed to standardize and enhance the quality of individual data.
 
 The script first enriches individual records by incorporating
 information from the `idref_individual_table`, built from
-[scraping_idref_person.R](https://github.com/tdelcey/becoming_economists/blob/main/FR/R/scraping_idref_person.R).
+[scraping_idref_person.R](https://codeberg.org/tdelcey/becoming_economists/src/branch/main/FR/R/scraping_idref_person.R).
 When a name entity is linked to an IdRef identifier, supplementary
 details about the individual—such as organization affiliations, birth
 date, and relevant links (e.g., Wikipedia pages)—are added from the
